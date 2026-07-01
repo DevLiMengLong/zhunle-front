@@ -1,0 +1,267 @@
+html, body, #app {
+  height: 100%;
+  margin: 0;
+  font-family: "Microsoft YaHei", sans-serif;
+  background: #f1f3fb;
+  color: #3d4a5b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.zunle-card {
+  background: #fff;
+  border-radius: 2px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.zunle-section {
+  margin-top: 20px;
+  background: #fff;
+}
+
+.zunle-section__title {
+  background: #2f86c9;
+  color: #fff;
+  text-align: center;
+  padding: 16px 20px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.zunle-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 20px 0;
+}
+
+.mobile-list {
+  display: none;
+}
+
+.mobile-record {
+  background: #fff;
+  border: 1px solid #e6eaf2;
+  border-radius: 6px;
+  padding: 14px;
+}
+
+.mobile-record + .mobile-record {
+  margin-top: 10px;
+}
+
+.mobile-record__title {
+  color: #29364a;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.mobile-record__sub {
+  color: #758295;
+  font-size: 13px;
+  line-height: 1.45;
+  margin-top: 4px;
+}
+
+.mobile-record__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.mobile-record__label {
+  color: #7b8798;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.mobile-record__value {
+  min-width: 0;
+  color: #354255;
+  font-size: 15px;
+  text-align: right;
+  word-break: break-word;
+}
+
+.mobile-record__actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+
+.mobile-empty {
+  padding: 18px 12px;
+  color: #8a96a8;
+  font-size: 14px;
+  text-align: center;
+  background: #fff;
+}
+
+@media (max-width: 768px) {
+  body {
+    min-width: 0;
+    overflow-x: hidden;
+  }
+
+  .page-title {
+    margin-bottom: 12px !important;
+    color: #435167 !important;
+    font-size: 22px !important;
+    line-height: 1.35;
+  }
+
+  .zunle-card {
+    border-radius: 6px;
+    box-shadow: 0 1px 6px rgba(38, 51, 77, 0.06);
+  }
+
+  .filter-card {
+    padding: 12px 12px 2px !important;
+  }
+
+  .filter-card .el-form--inline .el-form-item {
+    display: block;
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 12px;
+  }
+
+  .filter-card .el-form-item__label {
+    float: none;
+    display: block;
+    padding: 0 0 6px;
+    color: #5d6a7d;
+    line-height: 1.35;
+    text-align: left;
+  }
+
+  .filter-card .el-form-item__content {
+    display: block;
+    width: 100%;
+    line-height: 1.35;
+  }
+
+  .filter-card .el-button,
+  .filter-card .el-select,
+  .filter-card .el-input,
+  .filter-card .el-date-editor.el-input,
+  .filter-card .el-date-editor.el-input__inner {
+    width: 100%;
+  }
+
+  .desktop-table {
+    display: none !important;
+  }
+
+  .mobile-list {
+    display: block;
+  }
+
+  .zunle-section {
+    margin-top: 14px;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  .zunle-section__title {
+    padding: 11px 14px;
+    font-size: 18px;
+    text-align: left;
+  }
+
+  .zunle-section .mobile-list {
+    padding: 10px;
+    background: #f7f9fc;
+  }
+
+  .mobile-record .el-input-number {
+    width: 148px;
+  }
+
+  .mobile-record .el-input-number .el-input__inner {
+    text-align: center;
+  }
+
+  .page-with-actions {
+    padding-bottom: 72px;
+  }
+
+  .zunle-form-actions {
+    position: fixed;
+    left: 12px;
+    right: 12px;
+    bottom: calc(62px + env(safe-area-inset-bottom));
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(92px, 1fr));
+    gap: 8px;
+    z-index: 29;
+    margin: 0;
+    padding: 10px 12px 12px;
+    background: rgba(241, 243, 251, 0.96);
+    box-shadow: 0 -1px 8px rgba(38, 51, 77, 0.08);
+  }
+
+  .zunle-form-actions .el-button {
+    width: 100%;
+    min-height: 40px;
+    margin-left: 0 !important;
+  }
+
+  .el-dialog {
+    width: calc(100vw - 24px) !important;
+    max-width: 640px;
+    margin-top: 6vh !important;
+  }
+
+  .el-dialog__header {
+    padding: 16px 16px 10px;
+  }
+
+  .el-dialog__body {
+    max-height: 68vh;
+    overflow: auto;
+    padding: 12px 16px;
+  }
+
+  .el-dialog__footer {
+    padding: 10px 16px 16px;
+  }
+
+  .el-dialog__footer .el-button {
+    min-width: 88px;
+  }
+
+  .el-dialog .el-input,
+  .el-dialog .el-select,
+  .el-dialog .el-textarea {
+    width: 100%;
+  }
+
+  .account-dialog .el-form-item__label {
+    float: none !important;
+    display: block;
+    width: auto !important;
+    padding: 0 0 6px;
+    color: #5d6a7d;
+    line-height: 1.35;
+    text-align: left;
+  }
+
+  .account-dialog .el-form-item__content {
+    margin-left: 0 !important;
+    line-height: 1.35;
+  }
+
+  .el-message-box {
+    width: calc(100vw - 32px) !important;
+  }
+
+  .el-picker-panel {
+    max-width: calc(100vw - 16px);
+  }
+}

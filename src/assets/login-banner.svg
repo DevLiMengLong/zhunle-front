@@ -1,0 +1,42 @@
+<svg width="760" height="560" viewBox="0 0 760 560" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Johnsonville login banner</title>
+  <desc id="desc">Soft farm illustration with Johnsonville brand mark.</desc>
+  <rect width="760" height="560" fill="#EEF4F5"/>
+  <path d="M0 0H760V560H0V0Z" fill="url(#sky)"/>
+  <path d="M0 325C90 279 184 258 284 280C365 298 439 347 529 333C608 321 677 282 760 296V560H0V325Z" fill="#E6D8C3" fill-opacity=".62"/>
+  <path d="M0 372C94 323 177 314 270 340C341 360 401 411 486 398C591 382 660 329 760 348V560H0V372Z" fill="#DED5C6" fill-opacity=".68"/>
+  <g opacity=".42" stroke="#8F8B82" stroke-width="3" stroke-linecap="round">
+    <path d="M90 430L220 358L340 432"/>
+    <path d="M124 421V385H296V421"/>
+    <path d="M166 405V382H205V405"/>
+    <path d="M238 405V382H276V405"/>
+    <path d="M84 431H348"/>
+    <path d="M96 448H334"/>
+    <path d="M582 257H710V432H522V306L582 257Z"/>
+    <path d="M604 295H636V337H604V295Z"/>
+    <path d="M660 295H692V337H660V295Z"/>
+    <path d="M578 374H620V432H578V374Z"/>
+    <path d="M522 306H710"/>
+    <path d="M532 276H720"/>
+  </g>
+  <g opacity=".28" stroke="#B8AA92" stroke-width="5" stroke-linecap="round">
+    <path d="M44 512C129 481 232 474 326 493C423 512 506 515 606 489C657 476 705 471 754 481"/>
+    <path d="M26 535C119 507 222 507 315 524C414 543 532 543 632 518C674 508 716 504 758 510"/>
+  </g>
+  <g transform="translate(236 205)">
+    <path d="M3 111V56C3 45 12 36 23 36H73C85 13 111 1 144 1C177 1 203 13 215 36H265C276 36 285 45 285 56V111C285 122 276 131 265 131H23C12 131 3 122 3 111Z" fill="#FFF4D9" stroke="#36312B" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M69 36C82 11 108 0 144 0C180 0 206 11 219 36" fill="#F6D884" stroke="#36312B" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M83 36C96 21 116 14 144 14C172 14 192 21 205 36" stroke="#AF7722" stroke-width="4" stroke-linecap="round"/>
+    <path d="M96 45H194" stroke="#36312B" stroke-width="4" stroke-linecap="round"/>
+    <path d="M112 51L122 43L132 51M144 51L154 43L164 51M176 51L186 43L196 51" stroke="#36312B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="18" y="50" width="252" height="67" rx="10" fill="#A71934" stroke="#E7C56A" stroke-width="5"/>
+    <text x="144" y="100" text-anchor="middle" fill="#F5EFE5" stroke="#642B1F" stroke-width="1.2" paint-order="stroke fill" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700">Johnsonville</text>
+  </g>
+  <defs>
+    <linearGradient id="sky" x1="380" y1="0" x2="380" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8E4E7"/>
+      <stop offset=".48" stop-color="#EEF2ED"/>
+      <stop offset="1" stop-color="#E2D1B9"/>
+    </linearGradient>
+  </defs>
+</svg>
